@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>show</title>
+</head>
+<body>
+<h1>Bruger Oprettet!</h1>
+<p>Navn: <span th:text="${bruger.navn}"></span></p>
+<p>Email: <span th:text="${bruger.email}"></span></p>
+
+<a th:href="@{/bruger/rediger}">Rediger bruger</a>
+<br>
+<a th:href="@{/}">Tilbage til forsiden</a>
+</body>
+</html>
